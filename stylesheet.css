@@ -1,0 +1,112 @@
+.ulipboard-panel {
+  background-color: rgba(36, 36, 40, 0.97);
+  color: #f2f2f2;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 16px;
+  padding: 10px;
+  spacing: 8px;
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.45);
+}
+
+.ulipboard-header {
+  padding: 2px 4px 0 6px;
+}
+
+.ulipboard-title {
+  font-weight: bold;
+  font-size: 11pt;
+}
+
+.ulipboard-clear {
+  font-size: 9pt;
+  padding: 4px 10px;
+  border-radius: 8px;
+  color: rgba(255, 255, 255, 0.75);
+}
+
+.ulipboard-clear:hover {
+  background-color: rgba(255, 255, 255, 0.10);
+  color: #ffffff;
+}
+
+.ulipboard-search {
+  border-radius: 10px;
+  padding: 7px 10px;
+  background-color: rgba(255, 255, 255, 0.07);
+  color: #ffffff;
+  caret-color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.ulipboard-search:focus {
+  border-color: -st-accent-color;
+}
+
+.ulipboard-list {
+  spacing: 4px;
+}
+
+.ulipboard-row {
+  border-radius: 10px;
+  background-color: rgba(255, 255, 255, 0.04);
+  padding: 2px 4px 2px 2px;
+  spacing: 2px;
+}
+
+.ulipboard-row:selected {
+  background-color: -st-accent-color;
+  color: -st-accent-fg-color;
+}
+
+.ulipboard-row:hover {
+  background-color: rgba(255, 255, 255, 0.10);
+}
+
+.ulipboard-row:selected:hover {
+  background-color: -st-accent-color;
+}
+
+.ulipboard-item {
+  padding: 8px 8px;
+  border-radius: 8px;
+  color: inherit;
+}
+
+.ulipboard-item-label {
+  font-size: 10pt;
+  color: inherit;
+}
+
+.ulipboard-action {
+  padding: 6px;
+  border-radius: 8px;
+  color: inherit;
+}
+
+.ulipboard-action:hover {
+  background-color: rgba(255, 255, 255, 0.16);
+}
+
+.ulipboard-pin StIcon {
+  color: rgba(255, 255, 255, 0.35);
+}
+
+.ulipboard-row:selected .ulipboard-pin StIcon {
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.ulipboard-row.pinned .ulipboard-pin StIcon {
+  color: #ffcc4d;
+}
+
+.ulipboard-empty {
+  padding: 24px 8px;
+  text-align: center;
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.ulipboard-hint {
+  font-size: 8pt;
+  color: rgba(255, 255, 255, 0.5);
+  padding: 0 6px 2px 6px;
+}

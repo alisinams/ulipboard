@@ -1,0 +1,9 @@
+{
+  "uuid": "ulipboard@alisinams.github.io",
+  "name": "Ulipboard",
+  "description": "A Windows-style clipboard history for GNOME. Press Super+V to open your recent copies, pick one, and it gets pasted.",
+  "shell-version": ["48", "49", "50"],
+  "settings-schema": "org.gnome.shell.extensions.ulipboard",
+  "url": "https://github.com/alisinams/ulipboard",
+  "version": 1
+}

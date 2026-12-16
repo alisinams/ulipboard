@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.ulipboard" path="/org/gnome/shell/extensions/ulipboard/">
+    <key name="toggle-ulipboard" type="as">
+      <default><![CDATA[['<Super>v']]]></default>
+      <summary>Shortcut that opens the clipboard history</summary>
+    </key>
+    <key name="history-size" type="i">
+      <range min="5" max="500"/>
+      <default>50</default>
+      <summary>How many recent copies to keep (pinned items are not counted)</summary>
+    </key>
+    <key name="auto-paste" type="b">
+      <default>true</default>
+      <summary>Paste the chosen item into the focused window right away</summary>
+    </key>
+    <key name="save-history" type="b">
+      <default>true</default>
+      <summary>Keep the history on disk so it survives logout and screen lock</summary>
+    </key>
+  </schema>
+</schemalist>
