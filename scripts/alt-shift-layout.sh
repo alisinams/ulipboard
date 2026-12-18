@@ -13,8 +13,10 @@ if [[ "${1:-}" == "--undo" ]]; then
     exit 0
 fi
 
+# In layouts such as Persian (ir), the right Alt key is AltGr (ISO_Level3_Shift),
+# not Alt_R, so the last two entries make right Alt+Shift work there too.
 gsettings set $SCHEMA switch-input-source \
-    "['<Super>space', 'XF86Keyboard', '<Alt>Shift_L', '<Shift>Alt_L', '<Alt>Shift_R', '<Shift>Alt_R']"
+    "['<Super>space', 'XF86Keyboard', '<Alt>Shift_L', '<Shift>Alt_L', '<Alt>Shift_R', '<Shift>Alt_R', '<Mod5>Shift_R', '<Shift>ISO_Level3_Shift']"
 gsettings set $SCHEMA switch-input-source-backward \
     "['<Shift><Super>space', '<Shift>XF86Keyboard']"
 
